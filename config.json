@@ -7,13 +7,13 @@
       "protocol": "trojan",
       "settings": {
         "clients": [
-          { "password": "WDZJGEcYNjqEJsavjc2TTvbt" }
+          { "password": "Jonathan-trojan" }
         ]
       },
       "streamSettings": {
         "network": "ws",
         "security": "none",
-        "wsSettings": { "path": "/jonathan/trojan/243" }
+        "wsSettings": { "path": "/JONATHAN@GCP_TROJAN" }
       }
     }
   ],
